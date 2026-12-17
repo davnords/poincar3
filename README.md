@@ -1,6 +1,9 @@
 <div align="center">
-<h1>Emergent Multi-View Geometry Through Self-Distillation</h1>
+<h1>Poincar3: Multi-View Self-Distillation for 3D Representation Learning</h1>
 
+<h3>ICLR 2027</h3>
+
+<a href="https://openreview.net/forum?id=m3PWWodvGp"><img src="https://img.shields.io/badge/ICLR-2027-1d3a6b" alt="ICLR 2027"></a>
 <a href="https://arxiv.org/abs/2609.39227"><img src="https://img.shields.io/badge/arXiv-2609.39227-b31b1b" alt="arXiv"></a>
 <a href="https://pypi.org/project/poincar3/"><img src="https://img.shields.io/pypi/v/poincar3" alt="PyPI"></a>
 <a href="https://www.davnords.com/poincar3"><img src="https://img.shields.io/badge/Project_Page-green" alt="Project Page"></a>
@@ -22,6 +25,7 @@
 We release a 3D foundation model, Poincar3, that learns multi-view geometry from only training on image sequences. Poincar3 uses a multi-view transformer and self-distillation, achieving strong zero-shot features and attention maps. For example, you can finetune our model for just 10K steps on one GPU and get 65+ AUC@30 on RE10K, whereas training from scratch gives around 5 AUC@30.
 
 ## Updates
+- [December 17, 2026] Poincar3 is accepted to ICLR 2027! The paper is now titled *Poincar3: Multi-View Self-Distillation for 3D Representation Learning* (previously *Emergent Multi-View Geometry Through Self-Distillation*).
 - [September 30, 2026] Poincar3 public code release.
 
 ## Install
@@ -180,14 +184,11 @@ Please feel free to email me directly at davnords@chalmers.se for any questions.
 ## BibTeX
 
 ```bibtex
-@misc{nordstrom2026emergentmultiview,
-      title={Emergent Multi-View Geometry Through Self-Distillation}, 
+@inproceedings{nordstrom2027poincar3,
+      title={Poincar3: Multi-View Self-Distillation for 3D Representation Learning},
       author={David Nordström and Thibaut Loiseau and Vincent Lepetit and Michael Felsberg and Guillaume Bourmaud and Fredrik Kahl},
-      year={2026},
-      eprint={2609.39227},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2609.39227}, 
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027},
 }
 ```
 Also consider citing SeeSE(3) which we build our motivation from:

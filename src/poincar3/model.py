@@ -27,7 +27,7 @@ _ENCODER_SIZES = {"vits": (384, 12, 6), "vitb": (768, 12, 12), "vitl": (1024, 24
 
 
 class Poincar3(Model):
-    """Emergent multi-view geometry through self-distillation.
+    """Poincar3: multi-view self-distillation for 3D representation learning.
 
     A per-frame ViT encoder (`self.encoder`) followed by a cross-view decoder
     that alternates per-frame self-attention (`frame_blocks`) with inter-frame
